@@ -97,8 +97,14 @@
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1380,
-  "dep_bumps": [],
+  "chain_id": 1394,
+  "dep_bumps": [
+    {
+      "module": "laravel/framework",
+      "to": "12.74.0",
+      "why": "GHSA-8h64-cpq2-9h2g: laravel/framework v12.71.0 -> 12.74.0"
+    }
+  ],
   "expected_residuals": [],
   "images": [
     {
@@ -222,9 +228,9 @@
     ],
     "ref": "v26.09.3",
     "repo": "https://github.com/BookStackApp/BookStack",
-    "source_date_epoch": 1796190593,
+    "source_date_epoch": 1796263621,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v26.09.3-CE-ubuntu24.04-r5 was cut (2026-12-02T05:49:53Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit bf680915b6db, dated 2026-11-11T11:36:49Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v26.09.3-CE-ubuntu24.04-r6 was cut (2026-12-03T02:07:01Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit bf680915b6db, dated 2026-11-11T11:36:49Z (source.commit_epoch)."
   },
   "version": "v26.09.3"
 }
