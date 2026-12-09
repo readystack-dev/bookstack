@@ -66,9 +66,9 @@
       "reason": "USN-9187-1: libssh-4 0.10.6-2ubuntu0.5 -> 0.10.6-2ubuntu0.6"
     },
     {
-      "min_version": "2.6.1-2ubuntu0.7",
+      "min_version": "2.6.1-2ubuntu0.9",
       "package": "libexpat1",
-      "reason": "USN-9196-1: libexpat1 2.6.1-2ubuntu0.6 -> 2.6.1-2ubuntu0.7"
+      "reason": "CVE-2026-139881, CVE-2026-141595, CVE-2026-141596, UBUNTU-CVE-2026-139881 \u2026: libexpat1 2.6.1-2ubuntu0.8 -> 2.6.1-2ubuntu0.9"
     },
     {
       "min_version": "1.20.1-6ubuntu2.12",
@@ -91,13 +91,28 @@
       "reason": "CVE-2026-107364, CVE-2026-107708, CVE-2026-107778, CVE-2026-107884 \u2026: libkrb5support0 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
     },
     {
-      "min_version": "4.5.1+git230720-4ubuntu2.6",
+      "min_version": "4.5.1+git230720-4ubuntu2.7",
       "package": "libtiff6",
-      "reason": "UBUNTU-CVE-2026-12912: libtiff6 4.5.1+git230720-4ubuntu2.5 -> 4.5.1+git230720-4ubuntu2.6"
+      "reason": "CVE-2026-18495, CVE-2026-36849: libtiff6 4.5.1+git230720-4ubuntu2.6 -> 4.5.1+git230720-4ubuntu2.7"
+    },
+    {
+      "min_version": "2.39-0ubuntu8.13",
+      "package": "libc6",
+      "reason": "CVE-2026-136270: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
+    },
+    {
+      "min_version": "2.39-0ubuntu8.13",
+      "package": "libc-bin",
+      "reason": "UBUNTU-CVE-2026-100290, UBUNTU-CVE-2026-115819, UBUNTU-CVE-2026-121758, UBUNTU-CVE-2026-124024 \u2026: libc-bin 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
+    },
+    {
+      "min_version": "74.2-1ubuntu3.3",
+      "package": "libicu74",
+      "reason": "CVE-2025-5222, UBUNTU-CVE-2025-5222, USN-9584-1: libicu74 74.2-1ubuntu3.2 -> 74.2-1ubuntu3.3"
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1394,
+  "chain_id": 1552,
   "dep_bumps": [
     {
       "module": "laravel/framework",
@@ -228,9 +243,9 @@
     ],
     "ref": "v26.09.3",
     "repo": "https://github.com/BookStackApp/BookStack",
-    "source_date_epoch": 1796263621,
+    "source_date_epoch": 1796815512,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v26.09.3-CE-ubuntu24.04-r6 was cut (2026-12-03T02:07:01Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit bf680915b6db, dated 2026-11-11T11:36:49Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v26.09.3-CE-ubuntu24.04-r7 was cut (2026-12-09T11:25:12Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit bf680915b6db, dated 2026-11-11T11:36:49Z (source.commit_epoch)."
   },
   "version": "v26.09.3"
 }
