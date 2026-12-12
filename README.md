@@ -2,17 +2,15 @@
 
 **Stable, Open-source Releases, Automated** · [readystack.dev](https://readystack.dev)
 
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fbookstack-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/bookstack) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/bookstack)](https://hub.docker.com/r/readystack/bookstack) [![Grade at release](https://img.shields.io/badge/grade%20at%20release-A%20%2894%25%29-2ea44f)](https://readystack.dev/products/bookstack) [![Signed: cosign](https://img.shields.io/badge/signed-cosign-2ea44f)](https://readystack.dev/keys/cosign.pub) ![SBOM: SPDX](https://img.shields.io/badge/SBOM-SPDX-2ea44f) ![Provenance: SLSA v1](https://img.shields.io/badge/provenance-SLSA%20v1-2ea44f) ![Offline rebuild: verified](https://img.shields.io/badge/offline%20rebuild-verified-2ea44f)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-readystack%2Fbookstack-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/r/readystack/bookstack) [![Docker pulls](https://img.shields.io/docker/pulls/readystack/bookstack)](https://hub.docker.com/r/readystack/bookstack)
 
 # BookStack: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/bookstack:v26.09.3-CE-ubuntu24.04-r7`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/bookstack:v26.09.3-CE-ubuntu24.04-r8`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [v26.09.3-CE-ubuntu24.04-r7](https://github.com/readystack-dev/bookstack/releases/tag/v26.09.3-CE-ubuntu24.04-r7)
-- Image: [`docker.io/readystack/bookstack:v26.09.3-CE-ubuntu24.04-r7`](https://hub.docker.com/r/readystack/bookstack/tags), manifest digest `sha256:1f1ac4d0c481a90aad176db13e0581f72595ed77c6ffbd36ded13e99ae54fdc1`
+- Release: [v26.09.3-CE-ubuntu24.04-r8](https://github.com/readystack-dev/bookstack/releases/tag/v26.09.3-CE-ubuntu24.04-r8)
+- Image: [`docker.io/readystack/bookstack:v26.09.3-CE-ubuntu24.04-r8`](https://hub.docker.com/r/readystack/bookstack/tags), manifest digest `sha256:2905c9afa2c9e7fcc183e53513f1177d47ab638541db2294b50ccc0ebc7e3783`
 - Product page: https://readystack.dev/products/bookstack
-- Source and build recipe: https://readystack.dev/products/bookstack/recipe
-- Build trail: https://readystack.dev/products/bookstack/trail/v26.09.3-CE-ubuntu24.04-r7
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=bookstack
 
 ## The image
@@ -29,23 +27,11 @@ A typical use: An IT team keeps runbooks, onboarding notes and how-to guides in 
 
 From the upstream project's own description: https://github.com/BookStackApp/BookStack, https://www.bookstackapp.com/.
 
-## This release
-
-- Docker Scout policy grade at release: **A** (94%), graded 2026-12-09 with `docker scout policy` (CLI 1.26.0, docker-default configuration).
-  - Docker Scout counts 139 packages with copyleft licences (GPL, LGPL, MPL), 133 of them operating-system packages (it counts only packages whose licence it can read; the SBOM lists every component).
-- Signed with ReadyStack's release key (fingerprint `04daa92344a52dbc`): https://readystack.dev/keys/cosign.pub.
-- Runs as a non-root user (`bookstack`).
-- Attestations on the image: an SPDX SBOM and SLSA provenance v1.
-- Rebuilt from this kit with network egress blocked on 2026-12-09; the rebuilt image digest is the published one.
-- Base: Ubuntu 24.04.
-
-The current grade, measured again every day, is on https://readystack.dev/products/bookstack.
-
 BookStack is distributed under its upstream licence (MIT); the kit contains upstream's source under that licence, and each vendored component under its own.
 
 ## Download
 
-From the [v26.09.3-CE-ubuntu24.04-r7 release](https://github.com/readystack-dev/bookstack/releases/tag/v26.09.3-CE-ubuntu24.04-r7): `ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r7.tar.gz` (204.3 MB), SHA-256 `5868a63aa5e6815951afe2ab4a2a933d49a3ce41c08a1faf45925c8affe8fdfe`.
+From the [v26.09.3-CE-ubuntu24.04-r8 release](https://github.com/readystack-dev/bookstack/releases/tag/v26.09.3-CE-ubuntu24.04-r8): `ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r8.tar.gz` (205.6 MB), SHA-256 `2dda8639b51c08a6c22bb8bfaf5de01c55f1737dfcc66ea1c413c1b5bb8a4f1a`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -57,18 +43,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r7.rebuild.json.sigstore ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r7.rebuild.json
+  --bundle ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r8.rebuild.json.sigstore ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r8.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r7.tar.gz
-cd v26.09.3-CE-ubuntu24.04-r7
+tar -xpzf ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r8.tar.gz
+cd v26.09.3-CE-ubuntu24.04-r8
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r7.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r8.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 

@@ -1,7 +1,7 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "bookstack",
-  "image": "readystack/bookstack:v26.09.3-CE-ubuntu24.04-r7",
+  "image": "readystack/bookstack:v26.09.3-CE-ubuntu24.04-r8",
   "build_method": "source-rebuild-php",
   "source": {
     "repo": "https://github.com/BookStackApp/BookStack",
@@ -102,8 +102,8 @@
         "dst": "/app/version"
       }
     ],
-    "source_date_epoch": 1796815512,
-    "source_date_epoch_provenance": "the time release v26.09.3-CE-ubuntu24.04-r7 was cut (2026-12-09T11:25:12Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit bf680915b6db, dated 2026-11-11T11:36:49Z (source.commit_epoch).",
+    "source_date_epoch": 1796997739,
+    "source_date_epoch_provenance": "the time release v26.09.3-CE-ubuntu24.04-r8 was cut (2026-12-11T14:02:19Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit bf680915b6db, dated 2026-11-11T11:36:49Z (source.commit_epoch).",
     "commit": "bf680915b6dbaf93eee5234ec72dc33bc5abafbf",
     "source_date_epoch_basis": "release-cut",
     "commit_epoch": 1794397009
