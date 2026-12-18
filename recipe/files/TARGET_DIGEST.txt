@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:205e199dd1eef1c7fab46f1b198ac1589bd8946805748c32b112da2f544608e7
-config_digest=sha256:ab45d1ce3d2af59c9771944d97ad23aacbe89874364f69ef8698e88b9e7b3591
-tag=readystack/bookstack:v26.09.3-CE-ubuntu24.04-r10
+image_manifest_digest=sha256:502519e150e3abc1d1783ee382be754bee1541768f23f68fa578de1a398abdb0
+config_digest=sha256:f289576a2595cd4b52716e9c80a96bf275ec5fd90b68300c7b76946dcafd6dad
+tag=readystack/bookstack:v26.09.3-CE-ubuntu24.04-r11
 probe_port=8080
 probe_path=/status
 probe_timeout=180
