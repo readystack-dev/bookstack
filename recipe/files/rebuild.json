@@ -16,16 +16,16 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1797604098,
-    "tree_hash": "sha256:a91e707b14e2daa2a1fc758a1d21c0fb21dba8a5c4da4f4f91930bba67896fdc"
+    "source_date_epoch": 1797906374,
+    "tree_hash": "sha256:d003c02394cf6798fd56a30f68abf47518371108a19f1105178a0208600d1c0a"
   },
   "probe": {
     "skip": "this image needs db (not part of this archive); boot it with your own services as the admin handbook describes"
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:f289576a2595cd4b52716e9c80a96bf275ec5fd90b68300c7b76946dcafd6dad",
-    "image_manifest_digest": "sha256:502519e150e3abc1d1783ee382be754bee1541768f23f68fa578de1a398abdb0",
-    "name": "docker.io/readystack/bookstack:v26.09.3-CE-ubuntu24.04-r11"
+    "config_digest": "sha256:55669c6c8d8073c8c6fd18c086cc8f8c28610551a854a354994ff7fec4fdc936",
+    "image_manifest_digest": "sha256:ca219fa4b41ec66c640dbd06871def117e4690bf901d8f0ef7bd000a7287615e",
+    "name": "docker.io/readystack/bookstack:v26.09.3-CE-ubuntu24.04-r12"
   }
 }

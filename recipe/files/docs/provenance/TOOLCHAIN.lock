@@ -71,24 +71,24 @@
       "reason": "CVE-2026-139881, CVE-2026-141595, CVE-2026-141596, UBUNTU-CVE-2026-139881 \u2026: libexpat1 2.6.1-2ubuntu0.8 -> 2.6.1-2ubuntu0.9"
     },
     {
-      "min_version": "1.20.1-6ubuntu2.12",
+      "min_version": "1.20.1-6ubuntu2.13",
       "package": "libgssapi-krb5-2",
-      "reason": "CVE-2026-107364, CVE-2026-107708, CVE-2026-107778, CVE-2026-107884 \u2026: libgssapi-krb5-2 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+      "reason": "UBUNTU-CVE-2026-131918, UBUNTU-CVE-2026-137717, UBUNTU-CVE-2026-138338, UBUNTU-CVE-2026-144713 \u2026: libgssapi-krb5-2 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
     },
     {
-      "min_version": "1.20.1-6ubuntu2.12",
+      "min_version": "1.20.1-6ubuntu2.13",
       "package": "libk5crypto3",
-      "reason": "CVE-2026-107364, CVE-2026-107708, CVE-2026-107778, CVE-2026-107884 \u2026: libk5crypto3 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+      "reason": "USN-9887-1: libk5crypto3 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
     },
     {
-      "min_version": "1.20.1-6ubuntu2.12",
+      "min_version": "1.20.1-6ubuntu2.13",
       "package": "libkrb5-3",
-      "reason": "CVE-2026-107364, CVE-2026-107708, CVE-2026-107778, CVE-2026-107884 \u2026: libkrb5-3 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+      "reason": "USN-9887-1: libkrb5-3 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
     },
     {
-      "min_version": "1.20.1-6ubuntu2.12",
+      "min_version": "1.20.1-6ubuntu2.13",
       "package": "libkrb5support0",
-      "reason": "CVE-2026-107364, CVE-2026-107708, CVE-2026-107778, CVE-2026-107884 \u2026: libkrb5support0 1.20.1-6ubuntu2.10 -> 1.20.1-6ubuntu2.12"
+      "reason": "USN-9887-1: libkrb5support0 1.20.1-6ubuntu2.12 -> 1.20.1-6ubuntu2.13"
     },
     {
       "min_version": "4.5.1+git230720-4ubuntu2.7",
@@ -127,7 +127,7 @@
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1689,
+  "chain_id": 1712,
   "dep_bumps": [
     {
       "module": "laravel/framework",
@@ -258,9 +258,9 @@
     ],
     "ref": "v26.09.3",
     "repo": "https://github.com/BookStackApp/BookStack",
-    "source_date_epoch": 1797604098,
+    "source_date_epoch": 1797906374,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v26.09.3-CE-ubuntu24.04-r11 was cut (2026-12-18T14:28:18Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit bf680915b6db, dated 2026-11-11T11:36:49Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v26.09.3-CE-ubuntu24.04-r12 was cut (2026-12-22T02:26:14Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit bf680915b6db, dated 2026-11-11T11:36:49Z (source.commit_epoch)."
   },
   "version": "v26.09.3"
 }
