@@ -96,14 +96,14 @@
       "reason": "CVE-2026-18495, CVE-2026-36849: libtiff6 4.5.1+git230720-4ubuntu2.6 -> 4.5.1+git230720-4ubuntu2.7"
     },
     {
-      "min_version": "2.39-0ubuntu8.13",
+      "min_version": "2.39-0ubuntu8.14",
       "package": "libc6",
-      "reason": "CVE-2026-136270: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
+      "reason": "UBUNTU-CVE-2026-146837: libc6 2.39-0ubuntu8.13 -> 2.39-0ubuntu8.14"
     },
     {
-      "min_version": "2.39-0ubuntu8.13",
+      "min_version": "2.39-0ubuntu8.14",
       "package": "libc-bin",
-      "reason": "UBUNTU-CVE-2026-100290, UBUNTU-CVE-2026-115819, UBUNTU-CVE-2026-121758, UBUNTU-CVE-2026-124024 \u2026: libc-bin 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
+      "reason": "UBUNTU-CVE-2026-146837: libc-bin 2.39-0ubuntu8.13 -> 2.39-0ubuntu8.14"
     },
     {
       "min_version": "74.2-1ubuntu3.3",
@@ -124,10 +124,20 @@
       "min_version": "8.5.0-2ubuntu10.17",
       "package": "curl",
       "reason": "UBUNTU-CVE-2026-111480, UBUNTU-CVE-2026-111481, UBUNTU-CVE-2026-111482, UBUNTU-CVE-2026-111878 \u2026: curl 8.5.0-2ubuntu10.16 -> 8.5.0-2ubuntu10.17"
+    },
+    {
+      "min_version": "1.17.6-1ubuntu4.12",
+      "package": "libheif-plugin-aomdec",
+      "reason": "USN-9916-1: libheif-plugin-aomdec 1.17.6-1ubuntu4.11 -> 1.17.6-1ubuntu4.12"
+    },
+    {
+      "min_version": "1.17.6-1ubuntu4.12",
+      "package": "libheif1",
+      "reason": "USN-9916-1: libheif1 1.17.6-1ubuntu4.11 -> 1.17.6-1ubuntu4.12"
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1712,
+  "chain_id": 1747,
   "dep_bumps": [
     {
       "module": "laravel/framework",
@@ -258,9 +268,9 @@
     ],
     "ref": "v26.09.3",
     "repo": "https://github.com/BookStackApp/BookStack",
-    "source_date_epoch": 1797906374,
+    "source_date_epoch": 1798106721,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v26.09.3-CE-ubuntu24.04-r12 was cut (2026-12-22T02:26:14Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit bf680915b6db, dated 2026-11-11T11:36:49Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v26.09.3-CE-ubuntu24.04-r13 was cut (2026-12-24T10:05:21Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit bf680915b6db, dated 2026-11-11T11:36:49Z (source.commit_epoch)."
   },
   "version": "v26.09.3"
 }
