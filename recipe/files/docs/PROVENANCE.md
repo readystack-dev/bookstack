@@ -1,4 +1,4 @@
-# Provenance — BookStack (`v26.09.3-CE-ubuntu24.04-r13`)
+# Provenance — BookStack (`v26.09.3-CE-ubuntu24.04-r14`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -13,18 +13,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-php`; base image `ubuntu:24.04`
 - Built with `--network=none` from vendored source, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1798106721` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1798178620` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/bookstack:v26.09.3-CE-ubuntu24.04-r13` — index digest `sha256:0b008d7578bc4cc3bca29d68dbbd143e2a80f7890b6552dfaf77bfb5f911bba1` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:cde919b569a03b1719cd494c8d89db674fdb6d3ac4ace70909b632f8da1edcd6` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/bookstack:v26.09.3-CE-ubuntu24.04-r14` — index digest `sha256:efcceae4f91771f4bf233f0ccc203c132ca2aa9f422a5d830ee79232f9afe292` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:eae7fe99419fb4d79cfa0f37a7626081f038d4f00e1a2fdd8c5db81ce3090c0a` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/bookstack:v26.09.3-CE-ubuntu24.04-r13`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/bookstack:v26.09.3-CE-ubuntu24.04-r14`
 
 ## Pinned inputs, and why
 
@@ -32,5 +32,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r13.trail.json`, published beside this archive and signed with the release key (`ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r13.trail.json.sigstore`), and readable at https://readystack.dev/products/bookstack/trail/v26.09.3-CE-ubuntu24.04-r13.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r14.trail.json`, published beside this archive and signed with the release key (`ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r14.trail.json.sigstore`), and readable at https://readystack.dev/products/bookstack/trail/v26.09.3-CE-ubuntu24.04-r14.
 

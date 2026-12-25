@@ -66,9 +66,9 @@
       "reason": "USN-9187-1: libssh-4 0.10.6-2ubuntu0.5 -> 0.10.6-2ubuntu0.6"
     },
     {
-      "min_version": "2.6.1-2ubuntu0.9",
+      "min_version": "2.6.1-2ubuntu0.10",
       "package": "libexpat1",
-      "reason": "CVE-2026-139881, CVE-2026-141595, CVE-2026-141596, UBUNTU-CVE-2026-139881 \u2026: libexpat1 2.6.1-2ubuntu0.8 -> 2.6.1-2ubuntu0.9"
+      "reason": "USN-9925-1: libexpat1 2.6.1-2ubuntu0.9 -> 2.6.1-2ubuntu0.10"
     },
     {
       "min_version": "1.20.1-6ubuntu2.13",
@@ -137,7 +137,7 @@
     }
   ],
   "build_method": "source-rebuild-php",
-  "chain_id": 1747,
+  "chain_id": 1763,
   "dep_bumps": [
     {
       "module": "laravel/framework",
@@ -268,9 +268,9 @@
     ],
     "ref": "v26.09.3",
     "repo": "https://github.com/BookStackApp/BookStack",
-    "source_date_epoch": 1798106721,
+    "source_date_epoch": 1798178620,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release v26.09.3-CE-ubuntu24.04-r13 was cut (2026-12-24T10:05:21Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit bf680915b6db, dated 2026-11-11T11:36:49Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release v26.09.3-CE-ubuntu24.04-r14 was cut (2026-12-25T06:03:40Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit bf680915b6db, dated 2026-11-11T11:36:49Z (source.commit_epoch)."
   },
   "version": "v26.09.3"
 }
