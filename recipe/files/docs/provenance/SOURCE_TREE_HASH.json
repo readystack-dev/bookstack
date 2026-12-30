@@ -2,8 +2,8 @@
   "schema": "kitforge.source_tree_hash.v1",
   "slug": "bookstack",
   "repo": "https://github.com/BookStackApp/BookStack",
-  "ref": "v26.09.3",
-  "commit": "bf680915b6dbaf93eee5234ec72dc33bc5abafbf",
-  "tree_listing_sha256": "c735e100fd0c427420fd2fa7b4692756bb713b94d7ff80338925b8ab48b0d5d4",
-  "file_count": 2621
+  "ref": "v26.12.1",
+  "commit": "e3198608d9f6c797ab31fec8b3fa38821ed45f33",
+  "tree_listing_sha256": "2414b3f69cf45372ccc541fa1ee04d2b6f2a4bfc9cc96bed2aa3c44660349d0c",
+  "file_count": 2649
 }

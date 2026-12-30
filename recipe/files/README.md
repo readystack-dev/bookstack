@@ -1,6 +1,6 @@
-# Build kit for `readystack/bookstack:v26.09.3-CE-ubuntu24.04-r14`
+# Build kit for `readystack/bookstack:v26.12.1-CE-ubuntu24.04-r1`
 
-This archive rebuilds the linux/amd64 image `readystack/bookstack:v26.09.3-CE-ubuntu24.04-r14` from its own contents, with the network off, and checks the result against the image digest ReadyStack published, `sha256:eae7fe99419fb4d79cfa0f37a7626081f038d4f00e1a2fdd8c5db81ce3090c0a` (also in `TARGET_DIGEST.txt`). It holds everything the build needs, not the image itself.
+This archive rebuilds the linux/amd64 image `readystack/bookstack:v26.12.1-CE-ubuntu24.04-r1` from its own contents, with the network off, and checks the result against the image digest ReadyStack published, `sha256:9a20e50780df48099866f8c3f8f5c1d3435059762efa0353c7be1ecdced7b6e6` (also in `TARGET_DIGEST.txt`). It holds everything the build needs, not the image itself.
 
 Every release of this kit, its recipe and its defect issues are published at https://github.com/readystack-dev/bookstack; the product page is https://readystack.dev/products/bookstack.
 
@@ -9,8 +9,8 @@ Every release of this kit, its recipe and its defect issues are published at htt
 You need linux/amd64 Docker with `buildx` 0.30 or later, `jq` and `tar` (docs/REBUILD.md lists the rest, if any, and the hardware ReadyStack used).
 
 ```
-tar -xpzf ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r14.tar.gz    # -p keeps each file's mode
-cd v26.09.3-CE-ubuntu24.04-r14
+tar -xpzf ReadyStack-bookstack-v26.12.1-CE-ubuntu24.04-r1.tar.gz    # -p keeps each file's mode
+cd v26.12.1-CE-ubuntu24.04-r1
 ./BUILD_OFFLINE.sh            # builds with the network off, from this archive alone
 ./VERIFY_OFFLINE.sh           # compares the rebuilt digest with the published one, then checks the image
 ```
@@ -25,8 +25,8 @@ ReadyStack signs this archive's `rebuild.json` with its release key once the fin
 
 ```
 curl -fsSLo ../cosign.pub https://readystack.dev/keys/cosign.pub
-curl -fsSLo ../ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r14.rebuild.json.sigstore https://readystack.dev/api/kit/bookstack/v26.09.3-CE-ubuntu24.04-r14/files/ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r14.rebuild.json.sigstore
-python3 docs/rebuild-bundle/rebuild_bundle.py validate . --key ../cosign.pub --signature ../ReadyStack-bookstack-v26.09.3-CE-ubuntu24.04-r14.rebuild.json.sigstore
+curl -fsSLo ../ReadyStack-bookstack-v26.12.1-CE-ubuntu24.04-r1.rebuild.json.sigstore https://readystack.dev/api/kit/bookstack/v26.12.1-CE-ubuntu24.04-r1/files/ReadyStack-bookstack-v26.12.1-CE-ubuntu24.04-r1.rebuild.json.sigstore
+python3 docs/rebuild-bundle/rebuild_bundle.py validate . --key ../cosign.pub --signature ../ReadyStack-bookstack-v26.12.1-CE-ubuntu24.04-r1.rebuild.json.sigstore
 ```
 
 `validate` needs Python 3 and cosign. Without building anything it checks the signature over `rebuild.json`, every file's checksum, the tree hash over every file's path, mode and content, each base image layout's digest and the builder archive. `verify`, with the same arguments, also rebuilds with the builder's network egress blocked and exits 0 only when the rebuilt digest is the published one (docs/REBUILD.md).

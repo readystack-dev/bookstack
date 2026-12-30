@@ -33,7 +33,7 @@ RUN chmod 0755 /usr/local/bin/apache2-foreground && \
 RUN for sapi in apache2 cli; do \
       PHP_INI_SCAN_DIR=/etc/php/8.3/$sapi/conf.d php -c /etc/php/8.3/$sapi/php.ini -r '$m = array_map("strtolower", array_merge(get_loaded_extensions(), get_loaded_extensions(true))); $x = array_diff(array_slice($argv, 1), $m); if ($x) { fwrite(STDERR, "missing PHP extensions: " . implode(", ", $x) . "\n"); exit(1); }' "gd" "ldap" "zip" "pdo_mysql" "zend opcache" "curl" "dom" "fileinfo" "mbstring" "xml" || { echo "for the $sapi configuration"; exit 1; }; \
     done
-ARG SOURCE_DATE_EPOCH=1798178620
+ARG SOURCE_DATE_EPOCH=1798561678
 RUN (getent passwd bookstack >/dev/null 2>&1 || (groupadd -r bookstack && useradd -r -g bookstack -d /app bookstack)) && \
     mkdir -p /app/storage /app/storage/framework/cache /app/storage/framework/sessions /app/storage/framework/views /app/storage/logs /app/storage/uploads /app/storage/app /app/public/uploads /app/bootstrap/cache /var/run/apache2 /var/lock/apache2 /var/log/apache2 && \
     : "${SOURCE_DATE_EPOCH:?SOURCE_DATE_EPOCH must be set for a reproducible build}" && \
@@ -61,10 +61,10 @@ RUN chown -R bookstack:bookstack /app/storage /app/storage/framework/cache /app/
 LABEL org.opencontainers.image.title="BookStack"
 LABEL org.opencontainers.image.source="https://github.com/readystack-dev/bookstack"
 LABEL org.opencontainers.image.licenses="MIT"
-LABEL org.opencontainers.image.version="v26.09.3-CE-ubuntu24.04-r14"
+LABEL org.opencontainers.image.version="v26.12.1-CE-ubuntu24.04-r1"
 LABEL org.opencontainers.image.description="BookStack — a self-hosted, MIT-licensed documentation / wiki platform (Laravel/PHP)."
 LABEL org.opencontainers.image.vendor="ReadyStack.dev"
-LABEL org.opencontainers.image.revision="bf680915b6dbaf93eee5234ec72dc33bc5abafbf"
+LABEL org.opencontainers.image.revision="e3198608d9f6c797ab31fec8b3fa38821ed45f33"
 LABEL readystack.upstream.source="https://github.com/BookStackApp/BookStack"
 LABEL org.opencontainers.image.url="https://readystack.dev/products/bookstack"
 LABEL org.opencontainers.image.documentation="https://github.com/readystack-dev/bookstack#readme"

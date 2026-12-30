@@ -2,8 +2,8 @@
   "schema": "kitforge.custody_inputs.v1",
   "slug": "bookstack",
   "repo": "https://github.com/BookStackApp/BookStack",
-  "ref": "v26.09.3",
-  "commit": "bf680915b6dbaf93eee5234ec72dc33bc5abafbf",
+  "ref": "v26.12.1",
+  "commit": "e3198608d9f6c797ab31fec8b3fa38821ed45f33",
   "edition": "CE",
   "ce_audit": {
     "ce_only": true,

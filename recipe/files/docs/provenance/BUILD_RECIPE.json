@@ -1,11 +1,11 @@
 {
   "schema": "kitforge.build_recipe.v1",
   "slug": "bookstack",
-  "image": "readystack/bookstack:v26.09.3-CE-ubuntu24.04-r14",
+  "image": "readystack/bookstack:v26.12.1-CE-ubuntu24.04-r1",
   "build_method": "source-rebuild-php",
   "source": {
     "repo": "https://github.com/BookStackApp/BookStack",
-    "ref": "v26.09.3",
+    "ref": "v26.12.1",
     "php_version": "8.3",
     "_php_version_note": "composer.json requires php ^8.2.0 (config.platform.php 8.2.0) and no locked composer package needs more; upstream's dev Dockerfile uses php:8.3-apache. Since 2026-10-10 the image runs Ubuntu 24.04's own PHP 8.3 (it reports 8.3.6; Ubuntu backports security fixes into it) instead of the official php:8.4-apache-bookworm image, whose Debian 12 base our cerodeo-v1 scan grades F on vulnerabilities Debian does not fix. PHP 8.4 on Ubuntu 24.04 would need a third-party archive (a PPA): a supply-chain decision, not taken here; preflight check_php BLOCKs a retarget whose source needs more than the image's PHP.",
     "composer_install_cmd": "composer install --no-dev --optimize-autoloader --no-interaction --no-progress --prefer-dist",
@@ -102,11 +102,11 @@
         "dst": "/app/version"
       }
     ],
-    "source_date_epoch": 1798178620,
-    "source_date_epoch_provenance": "the time release v26.09.3-CE-ubuntu24.04-r14 was cut (2026-12-25T06:03:40Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit bf680915b6db, dated 2026-11-11T11:36:49Z (source.commit_epoch).",
-    "commit": "bf680915b6dbaf93eee5234ec72dc33bc5abafbf",
+    "source_date_epoch": 1798561678,
+    "source_date_epoch_provenance": "the time release v26.12.1-CE-ubuntu24.04-r1 was cut (2026-12-29T16:27:58Z), by scripts/retarget.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit e3198608d9f6, dated 2026-12-16T12:07:42Z (source.commit_epoch).",
+    "commit": "e3198608d9f6c797ab31fec8b3fa38821ed45f33",
     "source_date_epoch_basis": "release-cut",
-    "commit_epoch": 1794397009
+    "commit_epoch": 1797422862
   },
   "binaries_from_source": null,
   "runtime_packages": [
